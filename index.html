@@ -1,0 +1,46 @@
+  <canvas id="bg"></canvas> <!-- Magical background -->
+  <div class="container">
+    <div class="card">
+      <div class="inner-box" id="card">
+        
+        <!-- Login Form -->
+        <div class="form-box login">
+          <h2>Login</h2>
+          <form>
+            <div class="input-box">
+              <input type="text" required>
+              <label>Username</label>
+            </div>
+            <div class="input-box">
+              <input type="password" required>
+              <label>Password</label>
+            </div>
+            <button type="submit" class="btn">Login</button>
+            <p class="switch">Don’t have an account? <a href="#" onclick="openSignup()">Signup</a></p>
+          </form>
+        </div>
+
+        <!-- Signup Form -->
+        <div class="form-box signup">
+          <h2>Signup</h2>
+          <form>
+            <div class="input-box">
+              <input type="text" required>
+              <label>Username</label>
+            </div>
+            <div class="input-box">
+              <input type="email" required>
+              <label>Email</label>
+            </div>
+            <div class="input-box">
+              <input type="password" required>
+              <label>Password</label>
+            </div>
+            <button type="submit" class="btn">Signup</button>
+            <p class="switch">Already have an account? <a href="#" onclick="openLogin()">Login</a></p>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </div>
